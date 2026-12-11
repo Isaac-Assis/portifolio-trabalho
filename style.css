@@ -356,3 +356,13 @@
     html{ scroll-behavior:auto; }
     *{ transition:none !important; }
   }
+
+/* Links (podcast e materiais) */
+.materials a, .sources-list a{
+  color: var(--navy);
+  text-decoration: underline;
+  text-decoration-color: var(--gold);
+  text-underline-offset: 3px;
+}
+.materials a:hover, .sources-list a:hover{ color: var(--gold-deep); }
+.materials a:focus-visible, .sources-list a:focus-visible{ outline: 2px solid var(--gold-deep); outline-offset: 3px; }
